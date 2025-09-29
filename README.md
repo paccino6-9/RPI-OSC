@@ -177,3 +177,4 @@ Code organisé dans `src/rpi_osc/`. Les modules principaux :
 
 ## Licence
 Projet fourni tel quel. Ajoute la licence de ton choix si tu le redistribues.
+# RPI-OSC
